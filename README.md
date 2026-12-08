@@ -43,7 +43,7 @@ Groq LLM then uses the retrieved context to generate an answer.
 rag-chat-with-pdf/
 │
 ├── app.py
-├── RAG_test_story.pdf
+├── story.pdf
 ├── requirements.txt
 ├── .gitignore
 └── README.md
