@@ -51,8 +51,6 @@ rag-chat-with-pdf/
 
 ## ⚙️ Installation & Setup
 
-For detailed installation instructions, Python 3.12 setup, package installation, and step-by-step execution, refer to the provided **RAG-Chat-with-your-PDF-Notes** guide.
-
 **Quick Start (Windows):**
 
 1. Clone the repository:
